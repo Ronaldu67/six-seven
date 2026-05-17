@@ -1,0 +1,28 @@
+header {
+color:#FFBBCC   
+}
+body {
+    background-color: lemonchiffon; 
+    animation: shift 1.00s ease-out forwards;
+    text-align:center;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+.join {
+    width: 600px;
+    height: auto;
+}
+@keyframes shift {
+    from{  
+    opacity:0;
+    transform: translateY(30px);
+    }
+    to{
+    opacity:1;
+    transform: translateY(0);
+   } 
+}
+
+
+
